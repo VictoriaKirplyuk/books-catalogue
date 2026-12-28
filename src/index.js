@@ -1,7 +1,7 @@
 import {createBookImage, isFavoriteBook} from "./utils/utils"
 import "./styles/reset.css";
 import "./styles/style.css";
-import "./theme";
+import "./utils/theme";
 
 const searchButton = document.querySelector(".search-form__button");
 const searchInput = document.querySelector(".search-form__input")
@@ -25,7 +25,7 @@ searchButton.addEventListener('click', async (event) => {
             const response =
                 await fetch(`https://openlibrary.org/search.json?q=${searchQueries.replace(" ", "+")}`);
 
-            if (!response.ok) throw new Error(`HTTP error: ${response.status}`);
+            if (!response.ok) new Error(`HTTP error: ${response.status}`);
 
             const { docs: books } = await response.json();
 
@@ -60,7 +60,7 @@ searchButton.addEventListener('click', async (event) => {
                     img.src = "./assets/book-placeholder.jpg";
                 }, { once: true });
 
-                likeButton.addEventListener('click', (event) => {
+                likeButton.addEventListener('click', () => {
                     console.log(likeButton)
                     toggleFavorite(book, likeButton);
                 })

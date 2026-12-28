@@ -1,0 +1,9 @@
+body.dark-theme {
+    --white: #1c1313;
+    --green: #2b6e52;
+    --black: #e1dcd7;
+    --text: #4e604e;
+    --background: #171611;
+    --card: #c7c4c4;
+    --shadow: #706f63;
+}

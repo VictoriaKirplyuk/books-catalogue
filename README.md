@@ -2,6 +2,6 @@
 
 [Deploy](https://victoriakirplyuk.github.io/books-catalogue/)
 
-##### How to run the app 
+##### How to run the app
 - npm run build
 - npm start

@@ -4,4 +4,4 @@
 
 ##### How to run the app 
 - npm run build
-- npm install --save-dev webpack-dev-server
+- npm start

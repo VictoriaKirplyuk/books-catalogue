@@ -140,8 +140,7 @@ main {
 }
 
 .favorites__header .favorites__icon {
-    background-color: var(--favorite);
-    /*stroke: var(--green); */
+    background-color: var(--card);
     padding: 10px;
     border-radius: 15px;
 }
@@ -265,7 +264,7 @@ footer {
     opacity: 90%;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 1000px) {
     .library-layout {
         display: flex;
         flex-direction: column;
